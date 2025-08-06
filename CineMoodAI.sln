@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineMoodAI.Domain", "CineMoodAI.Domain\CineMoodAI.Domain.csproj", "{CA7EFB24-AD34-4125-A6D6-55BD231967B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineMoodAI.Application", "CineMoodAI.Application\CineMoodAI.Application.csproj", "{D21F7668-0DA5-4498-852F-E384C89A1E56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineMoodAI.Infrastructure", "CineMoodAI.Infrastructure\CineMoodAI.Infrastructure.csproj", "{28C61967-7293-4C36-8052-FEE534359B27}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineMoodAI.WebAPI", "CineMoodAI.WebAPI\CineMoodAI.WebAPI.csproj", "{C9205404-53B2-BC98-F40A-69F12CBBD5FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineMoodAI.AppHost", "CineMoodAI.AppHost\CineMoodAI.AppHost.csproj", "{5A87414F-289A-4681-AE33-3CABE545789D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CineMoodAI.ServiceDefaults", "CineMoodAI.ServiceDefaults\CineMoodAI.ServiceDefaults.csproj", "{4855F867-CEA5-9CDA-598E-6D5CDA591A8E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA7EFB24-AD34-4125-A6D6-55BD231967B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA7EFB24-AD34-4125-A6D6-55BD231967B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA7EFB24-AD34-4125-A6D6-55BD231967B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA7EFB24-AD34-4125-A6D6-55BD231967B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D21F7668-0DA5-4498-852F-E384C89A1E56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D21F7668-0DA5-4498-852F-E384C89A1E56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D21F7668-0DA5-4498-852F-E384C89A1E56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D21F7668-0DA5-4498-852F-E384C89A1E56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28C61967-7293-4C36-8052-FEE534359B27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28C61967-7293-4C36-8052-FEE534359B27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28C61967-7293-4C36-8052-FEE534359B27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28C61967-7293-4C36-8052-FEE534359B27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9205404-53B2-BC98-F40A-69F12CBBD5FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9205404-53B2-BC98-F40A-69F12CBBD5FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9205404-53B2-BC98-F40A-69F12CBBD5FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9205404-53B2-BC98-F40A-69F12CBBD5FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A87414F-289A-4681-AE33-3CABE545789D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A87414F-289A-4681-AE33-3CABE545789D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A87414F-289A-4681-AE33-3CABE545789D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A87414F-289A-4681-AE33-3CABE545789D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4855F867-CEA5-9CDA-598E-6D5CDA591A8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4855F867-CEA5-9CDA-598E-6D5CDA591A8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4855F867-CEA5-9CDA-598E-6D5CDA591A8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4855F867-CEA5-9CDA-598E-6D5CDA591A8E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5741553-61FC-4A44-A0E5-CFEAEAFB4F00}
+	EndGlobalSection
+EndGlobal
